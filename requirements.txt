@@ -1,0 +1,12 @@
+requests==2.31.0
+pyTelegramBotAPI==4.19.1
+urllib3==1.26.18
+sqlite3
+datetime
+threading
+re
+json
+os
+pathlib
+random
+time
